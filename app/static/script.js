@@ -116,8 +116,8 @@ document.addEventListener('DOMContentLoaded', function() {
     function showCopySuccess() {
         const originalText = copyBtn.innerHTML;
         copyBtn.innerHTML = '<span class="copy-icon">✅</span>Copied!';
-        copyBtn.style.background = '#10b981';
-        copyBtn.style.color = 'white';
+        copyBtn.style.background = '#000000';
+        copyBtn.style.color = '#ffffff';
         
         setTimeout(() => {
             copyBtn.innerHTML = originalText;
